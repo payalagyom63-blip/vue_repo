@@ -9,7 +9,7 @@ const commonStore = useCommonStore();
 </script>
 
 <template>
-  This will be the Login screen.
+  Login Screen - WIP
   <div>Checking state management:</div>
   <div>
     {{ commonStore.stateCheck }}
