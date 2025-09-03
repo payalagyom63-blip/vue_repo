@@ -1,7 +1,7 @@
 /**
- * Ansluta base colors
+ * Vue Boilerplate base colors
  */
-const ANSLUTA_COLORS = {
+const TEST_COLORS = {
   deepBlue: "#004880",
   darkBlue: "#002B47",
   midBlue: "#094771",
@@ -14,14 +14,14 @@ const ANSLUTA_COLORS = {
 };
 
 export const GLOBAL_COLORS = {
-  primary: ANSLUTA_COLORS.deepBlue,
-  secondary: ANSLUTA_COLORS.midBlue,
-  info: ANSLUTA_COLORS.blue,
-  warning: ANSLUTA_COLORS.yellow,
-  error: ANSLUTA_COLORS.red,
-  lightprimary: ANSLUTA_COLORS.bgBlue,
-  lightsecondary: ANSLUTA_COLORS.dustyBlue,
-  lightwarning: ANSLUTA_COLORS.bgYellow,
-  textPrimary: ANSLUTA_COLORS.darkBlue,
-  darkBg: ANSLUTA_COLORS.darkBlue,
+  primary: TEST_COLORS.deepBlue,
+  secondary: TEST_COLORS.midBlue,
+  info: TEST_COLORS.blue,
+  warning: TEST_COLORS.yellow,
+  error: TEST_COLORS.red,
+  lightprimary: TEST_COLORS.bgBlue,
+  lightsecondary: TEST_COLORS.dustyBlue,
+  lightwarning: TEST_COLORS.bgYellow,
+  textPrimary: TEST_COLORS.darkBlue,
+  darkBg: TEST_COLORS.darkBlue,
 };

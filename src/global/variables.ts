@@ -3,6 +3,6 @@
  */
 
 export const GLOBAL_VARS = {
-  companyName: "Ansluta",
+  companyName: "Vue Boilerplate",
   companyLogo: new URL("@/assets/images/logo.svg", import.meta.url).href,
 };
