@@ -4,5 +4,5 @@
 
 export const GLOBAL_VARS = {
   companyName: "Vue Boilerplate",
-  companyLogo: new URL("@/assets/images/logo.svg", import.meta.url).href,
+  companyLogo: new URL("@/assets/images/logo.png", import.meta.url).href,
 };

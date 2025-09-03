@@ -1,7 +1,7 @@
 /**
  * main.ts
  *
- * Bootstraps Vuetify and other plugins then mounts the App`
+ * Bootstraps Vuetify and other plugins then mounts the App
  */
 
 // Components
@@ -12,9 +12,6 @@ import { createApp } from "vue";
 
 // Plugins
 import { registerPlugins } from "./plugins";
-
-// Styles
-// import "@/assets/scss/style.scss";
 
 const app = createApp(App);
 
