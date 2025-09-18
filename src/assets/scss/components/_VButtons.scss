@@ -1,0 +1,17 @@
+.v-btn {
+  text-transform: capitalize !important;
+  letter-spacing: $btn-letter-spacing !important;
+}
+
+.v-btn--icon.v-btn--density-default {
+  width: calc(var(--v-btn-height) + 6px) !important;
+  height: calc(var(--v-btn-height) + 6px) !important;
+}
+
+.v-btn-group .v-btn {
+  height: inherit !important;
+}
+
+.v-btn-group--density-default.v-btn-group {
+  height: 45px !important;
+}

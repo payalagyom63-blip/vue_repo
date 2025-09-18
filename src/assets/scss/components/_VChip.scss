@@ -1,0 +1,16 @@
+.v-chip {
+  white-space: unset !important;
+  font-weight: 600 !important;
+
+  &.v-chip--density-default {
+    height: auto !important;
+    min-height: calc(var(--v-chip-height) + 0px) !important;
+  }
+
+  &.v-chip--size-default {
+    padding: 6px 12px !important;
+  }
+  &.v-chip--size-small {
+    padding: 5px 10px !important;
+  }
+}

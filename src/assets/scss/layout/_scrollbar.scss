@@ -1,0 +1,28 @@
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 6px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba(var(--v-theme-greylight));
+  -webkit-border-radius: 4px;
+  border-radius: 4px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(var(--v-theme-grey));
+}
+
+:root,
+* {
+  scrollbar-width: thin !important;
+  scrollbar-color: rgba(var(--v-theme-greylight)) transparent !important;
+}

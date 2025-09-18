@@ -1,0 +1,24 @@
+@use './variables' as *;
+
+@forward 'vuetify/settings' with (
+  /** VTooltip overrides */ $tooltip-background-color: rgb(var(--v-theme-info)) !default,
+  $tooltip-font-size: 0.75rem !default,
+  $tooltip-padding: 4px 8px !default,
+  $tooltip-text-color: rgb(var(--v-theme-on-primary)) !default,
+
+  /** VTable & VDataTable overrides */ $table-column-padding: 5px 8px,
+  $table-line-height: 1.2 !default,
+  $data-table-footer-padding: var(--v-data-table-footer-padding, 10px 8px) !default,
+
+  /** VExpansionPanel overrides */ $expansion-panel-active-title-min-height: 48px !default,
+
+  /** VListItem overrides */ $list-item-one-line-min-height: 44px !default,
+
+  /** VRadioGroup overrides */ $radio-group-label-selection-group-margin-top: 4px !default,
+
+  /** VCard overrides */ $card-title-white-space: unset !default,
+  $card-subtitle-white-space: unset !default,
+  /** VField overrides */ $field-label-floating-scale: 0.8 !default,
+  /** VSkeletonLoader overrides */
+  $skeleton-loader-text-background: rgba(var(--v-theme-greylight), var(--v-border-opacity)) //
+);

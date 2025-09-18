@@ -9,7 +9,8 @@ const theme: VuetifyOptions["theme"] = {
       variables: {
         "border-color": "#E5EAEF",
         "border-opacity": 1,
-        "disabled-opacity": 0.5,
+        "disabled-opacity": 1,
+        "placeholder-opacity": 0.3,
       },
       colors: {
         primary: GLOBAL_COLORS.primary,
@@ -28,6 +29,8 @@ const theme: VuetifyOptions["theme"] = {
         textPrimary: GLOBAL_COLORS.textPrimary,
         textSecondary: "#2A3547",
         inputBorder: "#CDDAE2",
+        disabledBorder: "#edf2fb",
+        disabledBg: "#f5f5f5",
         containerBg: "#ffffff",
         hoverColor: "#f6f9fc",
         surface: "#fff",
